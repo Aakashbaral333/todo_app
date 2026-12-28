@@ -14,7 +14,7 @@ router.post("/", async (req, res) => {
         res.json(newTodo.rows);
     }
     catch (error) {
-        console.error(err.message);
+        console.error(error.message);
         res.status(500).send("Server Error");
 
 
